@@ -5,8 +5,8 @@ const { v4: uuidv4 } = require('uuid')
 
 const jobs = {}
 
-const PYTHON = '/Users/himashutomar/Desktop/News Pulse /news-pulse/scraper/venv/bin/python3'
-const SCRAPER_DIR = '/Users/himashutomar/Desktop/News Pulse /news-pulse/scraper'
+const PYTHON = process.env.PYTHON_PATH || 'python3'
+const SCRAPER_DIR = process.env.SCRAPER_PATH || '../scraper'
 
 router.post('/trigger', (req, res) => {
   const jobId = uuidv4()
