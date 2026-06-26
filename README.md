@@ -11,7 +11,10 @@ A full-stack application that pulls live articles from multiple news RSS feeds, 
 
 ## Architecture
 
-news-pulse/ ├── scraper/ # Python — RSS ingestion, article extraction, TF-IDF clustering ├── backend/ # Node.js — REST API serving clusters and timeline data └── frontend/ # Next.js — visual timeline dashboard## Tech Stack
+news-pulse/
+├── scraper/ # Python — RSS ingestion, article extraction, TF-IDF clustering
+├── backend/ # Node.js — REST API serving clusters and timeline data 
+└── frontend/ # Next.js — visual timeline dashboard## Tech Stack
 
 | Layer | Tech | Purpose |
 
